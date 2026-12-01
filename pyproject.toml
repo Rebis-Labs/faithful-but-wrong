@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fbw-eval"
-version = "0.1.0"
+version = "0.1.1"
 description = "Recall-conditional evaluation for retrieval-augmented legal QA: faithfulness and correctness reported per retrieval bucket, plus citation verification against a corpus."
 readme = "README.md"
 requires-python = ">=3.9"

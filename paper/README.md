@@ -34,7 +34,7 @@ python paper/make_tables.py        # -> paper/tables/{numbers.json, tab_main.tex
 - `citation_verdicts.jsonl` — one line per citation: resolved id, outcome
   (`supported` / `unsupported` / `not_found` / `unverifiable` / `range_or_list`), judge rationale.
 - `report.json`, `report.md`, `citations.md` — the harness report for the set (bucket figures with CIs).
-- `outputs.jsonl` — the system's answers (Tiers A and C).
+- `outputs.jsonl` — the system's answers (Tiers A and C). Retrieved passages carry their text, except passages from court decisions (source `unknown` in the frozen corpus), whose text is withheld in this public release (`text_withheld: true`; 174 passages, 111 distinct) pending clarification of the reuse terms of their source portals. All metrics were computed on the full text; the tables regenerate from `records.jsonl` and do not read passage text.
 - `gold.jsonl` — reference answers and gold articles. **Released now for Tier A only** (transcribed from
   official replies of the Ministry of Labour and the Revenue Agency). Tier B and Tier C gold, and the
   Tier B outputs, are withheld until acceptance, as stated in the paper's data-availability section.
